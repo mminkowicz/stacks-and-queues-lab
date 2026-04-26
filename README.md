@@ -94,6 +94,20 @@ By focusing on **LIFO** (last-in, first-out) and **FIFO** (first-in, first-out) 
 
 ---
 
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone <your-fork-url>
+   cd stacks-and-queues-lab
+   ```
+2. Run the test suite (Python 3):
+   ```bash
+   python test_structures.py
+   ```
+
+All tests should print `[Pass]` for each check and end with `OK`.
+
 ## Submission
 Once your lab is complete and all tests are passing:
 
